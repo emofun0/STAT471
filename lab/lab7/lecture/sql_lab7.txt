@@ -1,0 +1,18 @@
+1.
+SELECT rank, name, COUNT(*)
+FROM data
+WHERE rank < 10
+
+2.
+SELECT *
+FROM data INNER JOIN data
+ON data.name = data.name
+ORDER BY name
+
+3.
+SELECT COUNT(*), MIN(rank)
+FROM data
+GROUP BY name, year
+HAVING COUNT(*) > 5
+GROUP BY name, year
+LIMIT 5
